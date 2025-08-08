@@ -1,0 +1,94 @@
+/* Container */
+.login-container {
+  width: 350px;
+  margin: 80px auto;
+  padding: 24px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.login-head {
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* Form */
+.login-form-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Input fields */
+.login-inp {
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.login-inp:focus {
+  outline: none;
+  border-color: #0073b1; /* LinkedIn blue */
+}
+
+/* Forgot password */
+.forgot-pass {
+  color: #0073b1;
+  font-size: 14px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  text-align: left;
+}
+
+/* Keep me logged in */
+/* .keep-signed {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 16px;
+  font-size: 14px;
+} */
+
+/* Button */
+.login-btn {
+  padding: 12px;
+  background-color: #0073b1;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.login-btn:hover {
+  background-color: #005f8d;
+}
+
+/* Join now */
+.join-now {
+  font-size: 14px;
+  margin-top: 16px;
+}
+
+.join-now a {
+  color: #0073b1;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.join-now a:hover {
+  text-decoration: underline;
+}

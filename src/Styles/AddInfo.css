@@ -1,0 +1,31 @@
+.add-info-container {
+  width: 400px;
+  margin: auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+}
+
+.add-info-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.add-info-form label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.add-info-form input,
+.add-info-form textarea {
+  padding: 8px;
+  margin-top: 5px;
+}
+
+.preview-img {
+  width: 80px;
+  height: 80px;
+  margin-top: 10px;
+  border-radius: 50%;
+  object-fit: cover;
+}
